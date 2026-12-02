@@ -2,7 +2,9 @@ I'm an AI Researcher focusing on Robotics, Computer vision, Neural networks, and
 
 I successfully sold my first software in autonomous drone navigation and currently working as the CTO of Counter-drone Tech start up. I also works on robotic safety.
 
-In addition to building AI-driven hardware and software solutions, I share my insights through AI-focused blog articles, making complex topics accessible to a broader audience. My passion lies in combining creativity and technology to build intelligent, human-centric solutions that push the boundaries of what’s possible.
+In addition to building AI-driven hardware and software solutions, I share my insights through AI-focused blog articles, making complex topics accessible to a broader audience. 
+Medium: https://medium.com/@vishwa.gw1998
+Hackernoon: https://hackernoon.com/vishwagw
 
 I am the creator and maintainer of flypi: a python library for drone communication and control. It currently covers the common companion-computer calls. https://github.com/kestrel-research/flypi.git
 

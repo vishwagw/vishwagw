@@ -1,6 +1,6 @@
 I'm an AI Researcher focusing on Robotics, Computer vision, Neural networks, and unmanned vehicle autonomy. My work spans autonomous drones with real-time obstacle avoidance and precision landing, smart home automation with voice-interactive AI assistants, and advanced applications like facial recognition, emotion detection, and reinforcement learning. 
 
-I successfully sold my first software in autonomous drone navigation and currently worked as the CTO of Counter-drone Tech start up. I also works on robotic safety.
+I successfully sold my first software in autonomous drone navigation and currently working as the CTO of Counter-drone Tech start up. I also works on robotic safety.
 
 In addition to building AI-driven hardware and software solutions, I share my insights through AI-focused blog articles, making complex topics accessible to a broader audience. My passion lies in combining creativity and technology to build intelligent, human-centric solutions that push the boundaries of what’s possible.
 

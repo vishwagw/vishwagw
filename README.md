@@ -13,7 +13,7 @@ I have written several papers on Robotics and Drone autonomy. You can read pre-p
 I have built and published my first world model for robots and drones to predicts what a the camera will see next, given a few past frames and a sequence of commands: https://huggingface.co/vishwaGW/Skyworld 
 
 
-I am an open source contributors for several robotics and drone projects. 
+I am an open source contributor for several robotics and drone projects. 
 
 I am always eager to collaborate on groundbreaking AI and robotics projects, explore emerging technologies, and contribute to the future of autonomous systems.
 
